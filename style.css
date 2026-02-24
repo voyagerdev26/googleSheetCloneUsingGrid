@@ -1,0 +1,25 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    display: grid;
+    grid-template-columns: repeat(27, 50px);
+}
+
+.cell{
+    border: 1px solid gray;
+    outline: none;
+
+}
+
+.cell-header{
+    background-color: rgb(200, 247, 193);
+    text-align: center;
+}
+
+.selected{
+    border: 3px solid rgb(4, 118, 163);
+}
